@@ -1,0 +1,32 @@
+:root {
+    color-scheme: dark;
+
+    --obsidian: #080809;
+    --graphite: #111114;
+    --surface: #1b191d;
+    --surface-raised: #211d21;
+
+    --crimson-deep: #761d2b;
+    --crimson: #b52339;
+    --signal: #e33d50;
+
+    --text: #f2ecee;
+    --muted: #a49a9e;
+    --muted-dark: #95898e;
+
+    --line: rgba(242, 236, 238, .12);
+    --line-strong: rgba(242, 236, 238, .19);
+
+    --mono: 'IBM Plex Mono', monospace;
+    --sans: 'Inter', sans-serif;
+    --display: 'Space Grotesk', sans-serif;
+
+    --ease: cubic-bezier(.22, .75, .22, 1);
+
+    --content: clamp(1240px, 76vw, 1840px);
+    --gutter: clamp(28px, 5vw, 96px);
+
+    --radius-panel: 22px;
+    --radius-card: 16px;
+    --radius-button: 11px;
+}
